@@ -1,0 +1,118 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sign Up Form</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background-color: #f4f7f6;
+        }
+
+        .container {
+            width: 300px;
+            margin: 30px auto;
+            padding: 20px;
+            background-color: white;
+            border-radius: 5px;
+        }
+
+        h2 {
+            text-align: center;
+        }
+
+        h4 {
+            color: #35b879;
+        }
+
+        input[type="text"],
+        input[type="password"],
+        textarea,
+        select {
+            width: 100%;
+            padding: 10px;
+            margin: 8px 0;
+            box-sizing: border-box;
+            border: none;
+            background-color: #eef2f2;
+        }
+
+        textarea {
+            height: 60px;
+        }
+
+        input[type="submit"] {
+            width: 100%;
+            padding: 10px;
+            background-color: #35b879;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h2>Sign Up</h2>
+
+    <form>
+
+        <h4>● Your Basic Info</h4>
+
+        Name:
+        <input type="text" name="name">
+
+        Email:
+        <input type="text" name="email">
+
+        Password:
+        <input type="password" name="password">
+
+        Age:
+        <br>
+        <input type="radio" name="age" value="under18">
+        Under 18
+        <br>
+
+        <input type="radio" name="age" value="over18">
+        Over 18
+        <br>
+
+        <h4>● Your Profile</h4>
+
+        Bio:
+        <textarea name="bio"></textarea>
+
+        Job Role:
+        <select name="job">
+            <option>Front-End Developer</option>
+            <option>Back-End Developer</option>
+            <option>Full-Stack Developer</option>
+        </select>
+
+        Interests:
+        <br>
+        <input type="checkbox" name="interest" value="development">
+        Development
+        <br>
+
+        <input type="checkbox" name="interest" value="design">
+        Design
+        <br>
+
+        <input type="checkbox" name="interest" value="business">
+        Business
+        <br><br>
+
+        <input type="submit" value="Sign Up">
+
+    </form>
+
+</div>
+
+</body>
+</html>
